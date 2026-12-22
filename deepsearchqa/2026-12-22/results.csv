@@ -1,0 +1,901 @@
+question,field,result,f1
+1,Politics & Government,fully_correct,1
+2,Media & Entertainment,fully_correct,1
+3,Media & Entertainment,fully_correct,1
+4,Education,fully_correct,1
+5,Geography,partly_correct,0.5
+6,Education,fully_correct,1
+7,Politics & Government,partly_correct,0.8571
+8,Other,fully_correct,1
+9,Other,fully_correct,1
+10,Health,fully_correct,1
+11,Science,fully_correct,1
+12,Health,fully_correct,1
+13,Finance & Economics,fully_correct,1
+14,History,fully_correct,1
+15,Education,fully_correct,1
+16,Politics & Government,fully_correct,1
+17,Science,fully_correct,1
+18,Sports,fully_correct,1
+19,Finance & Economics,fully_correct,1
+20,Travel,extra_items,0.7857
+21,Health,fully_correct,1
+22,Education,fully_correct,1
+23,Other,fully_correct,1
+24,Other,fully_correct,1
+25,Geography,fully_correct,1
+26,Politics & Government,fully_correct,1
+27,Politics & Government,fully_correct,1
+28,Geography,fully_correct,1
+29,Politics & Government,wrong,0
+30,Health,wrong,0
+31,Politics & Government,fully_correct,1
+32,Finance & Economics,fully_correct,1
+33,Finance & Economics,fully_correct,1
+34,Finance & Economics,fully_correct,1
+35,Education,fully_correct,1
+36,Current Events,fully_correct,1
+37,Politics & Government,fully_correct,1
+38,Education,fully_correct,1
+39,Geography,fully_correct,1
+40,Science,fully_correct,1
+41,Geography,fully_correct,1
+42,Politics & Government,fully_correct,1
+43,Other,fully_correct,1
+44,Health,fully_correct,1
+45,Health,fully_correct,1
+46,Science,extra_items,0.6667
+47,Finance & Economics,fully_correct,1
+48,Arts,fully_correct,1
+49,Health,fully_correct,1
+50,Health,fully_correct,1
+51,Education,fully_correct,1
+52,Other,fully_correct,1
+53,Finance & Economics,wrong,0
+54,Travel,fully_correct,1
+55,Politics & Government,fully_correct,1
+56,Finance & Economics,fully_correct,1
+57,Education,extra_items,0.6667
+58,Politics & Government,fully_correct,1
+59,Health,fully_correct,1
+60,Education,fully_correct,1
+61,Science,fully_correct,1
+62,Education,fully_correct,1
+63,Finance & Economics,wrong,0
+64,Arts,fully_correct,1
+65,Education,fully_correct,1
+66,Education,fully_correct,1
+67,Geography,extra_items,0.9091
+68,Science,fully_correct,1
+69,Travel,fully_correct,1
+70,Politics & Government,fully_correct,1
+71,History,fully_correct,1
+72,Health,fully_correct,1
+73,Science,fully_correct,1
+74,Politics & Government,fully_correct,1
+75,Technology,fully_correct,1
+76,Other,fully_correct,1
+77,Politics & Government,fully_correct,1
+78,Politics & Government,extra_items,0.9333
+79,Finance & Economics,fully_correct,1
+80,Geography,fully_correct,1
+81,Linguistics,fully_correct,1
+82,Education,fully_correct,1
+83,Technology,fully_correct,1
+84,Technology,wrong,0
+85,Other,fully_correct,1
+86,Finance & Economics,fully_correct,1
+87,Health,fully_correct,1
+88,Science,fully_correct,1
+89,Politics & Government,fully_correct,1
+90,Geography,fully_correct,1
+91,Other,fully_correct,1
+92,Science,wrong,0
+93,Politics & Government,partly_correct,0.8
+94,Science,fully_correct,1
+95,Health,fully_correct,1
+96,Education,fully_correct,1
+97,Politics & Government,fully_correct,1
+98,Politics & Government,fully_correct,1
+99,Media & Entertainment,fully_correct,1
+100,Education,fully_correct,1
+101,Finance & Economics,fully_correct,1
+102,Health,fully_correct,1
+103,Travel,fully_correct,1
+104,Health,fully_correct,1
+105,Finance & Economics,fully_correct,1
+106,Travel,fully_correct,1
+107,Geography,fully_correct,1
+108,Arts,wrong,0
+109,Sports,wrong,0
+110,History,fully_correct,1
+111,Media & Entertainment,fully_correct,1
+112,Finance & Economics,fully_correct,1
+113,Politics & Government,fully_correct,1
+114,Science,fully_correct,1
+115,Geography,fully_correct,1
+116,Science,fully_correct,1
+117,Geography,fully_correct,1
+118,Science,fully_correct,1
+119,Geography,fully_correct,1
+120,Politics & Government,fully_correct,1
+121,Politics & Government,fully_correct,1
+122,Science,fully_correct,1
+123,History,extra_items,0.9091
+124,History,fully_correct,1
+125,Politics & Government,fully_correct,1
+126,Biology,fully_correct,1
+127,Education,fully_correct,1
+128,Politics & Government,fully_correct,1
+129,Education,fully_correct,1
+130,Geography,fully_correct,1
+131,Geography,fully_correct,1
+132,Politics & Government,fully_correct,1
+133,Sports,fully_correct,1
+134,Science,fully_correct,1
+135,Science,fully_correct,1
+136,Geography,fully_correct,1
+137,Science,fully_correct,1
+138,Science,fully_correct,1
+139,Sports,fully_correct,1
+140,Media & Entertainment,extra_items,0.9655
+141,Politics & Government,fully_correct,1
+142,Finance & Economics,fully_correct,1
+143,Travel,fully_correct,1
+144,Finance & Economics,fully_correct,1
+145,History,fully_correct,1
+146,Politics & Government,fully_correct,1
+147,Education,fully_correct,1
+148,Technology,fully_correct,1
+149,Current Events,fully_correct,1
+150,Other,fully_correct,1
+151,Health,fully_correct,1
+152,Science,fully_correct,1
+153,Science,fully_correct,1
+154,Health,fully_correct,1
+155,Geography,fully_correct,1
+156,Health,fully_correct,1
+157,Other,fully_correct,1
+158,Politics & Government,extra_items,0.9524
+159,Geography,fully_correct,1
+160,Science,fully_correct,1
+161,Travel,fully_correct,1
+162,Health,fully_correct,1
+163,Education,fully_correct,1
+164,Finance & Economics,fully_correct,1
+165,Arts,fully_correct,1
+166,Politics & Government,fully_correct,1
+167,Education,extra_items,0.8
+168,Science,fully_correct,1
+169,Finance & Economics,fully_correct,1
+170,Travel,fully_correct,1
+171,Finance & Economics,fully_correct,1
+172,Finance & Economics,extra_items,0.8889
+173,Education,fully_correct,1
+174,Geography,fully_correct,1
+175,Other,fully_correct,1
+176,Other,fully_correct,1
+177,Politics & Government,fully_correct,1
+178,Sports,fully_correct,1
+179,Finance & Economics,fully_correct,1
+180,Science,fully_correct,1
+181,Finance & Economics,fully_correct,1
+182,Geography,fully_correct,1
+183,Media & Entertainment,extra_items,0.8
+184,Science,fully_correct,1
+185,Finance & Economics,fully_correct,1
+186,Health,fully_correct,1
+187,Other,fully_correct,1
+188,Arts & Entertainment,fully_correct,1
+189,Politics & Government,fully_correct,1
+190,Finance & Economics,extra_items,0.5217
+191,Geography,extra_items,0.8
+192,Other,fully_correct,1
+193,Health,fully_correct,1
+194,Media & Entertainment,fully_correct,1
+195,Education,fully_correct,1
+196,Sports,partly_correct,0.8889
+197,Science,fully_correct,1
+198,Arts,fully_correct,1
+199,Finance & Economics,wrong,0
+200,Politics & Government,fully_correct,1
+201,Travel,fully_correct,1
+202,Politics & Government,fully_correct,1
+203,Finance & Economics,fully_correct,1
+204,Geography,fully_correct,1
+205,Geography,fully_correct,1
+206,Science,fully_correct,1
+207,Other,fully_correct,1
+208,Education,fully_correct,1
+209,Arts,fully_correct,1
+210,Politics & Government,fully_correct,1
+211,Geography,fully_correct,1
+212,Science,fully_correct,1
+213,Geography,fully_correct,1
+214,Finance & Economics,fully_correct,1
+215,Geography,fully_correct,1
+216,Health,extra_items,0.8571
+217,Health,fully_correct,1
+218,Science,fully_correct,1
+219,Finance & Economics,wrong,0
+220,History,fully_correct,1
+221,Finance & Economics,fully_correct,1
+222,Politics & Government,fully_correct,1
+223,Politics & Government,extra_items,0.8421
+224,Politics & Government,fully_correct,1
+225,Science,fully_correct,1
+226,Politics & Government,fully_correct,1
+227,Education,fully_correct,1
+228,Politics & Government,fully_correct,1
+229,Education,extra_items,0.9907
+230,Arts,fully_correct,1
+231,Technology,fully_correct,1
+232,Health,fully_correct,1
+233,Geography,fully_correct,1
+234,Other,fully_correct,1
+235,Health,fully_correct,1
+236,Finance & Economics,fully_correct,1
+237,Finance & Economics,fully_correct,1
+238,Science,wrong,0
+239,Science,fully_correct,1
+240,Arts,fully_correct,1
+241,Politics & Government,fully_correct,1
+242,Technology,fully_correct,1
+243,Geography,fully_correct,1
+244,Education,fully_correct,1
+245,Science,fully_correct,1
+246,Other,fully_correct,1
+247,Technology,fully_correct,1
+248,Politics & Government,fully_correct,1
+249,Finance & Economics,fully_correct,1
+250,Other,fully_correct,1
+251,Education,fully_correct,1
+252,Science,fully_correct,1
+253,Education,fully_correct,1
+254,Politics & Government,fully_correct,1
+255,Science,fully_correct,1
+256,Media & Entertainment,fully_correct,1
+257,Finance & Economics,fully_correct,1
+258,Technology,wrong,0
+259,Politics & Government,fully_correct,1
+260,Finance & Economics,fully_correct,1
+261,Politics & Government,extra_items,0.8
+262,Media & Entertainment,fully_correct,1
+263,Science,fully_correct,1
+264,Health,wrong,0
+265,Science,fully_correct,1
+266,Science,fully_correct,1
+267,Health,fully_correct,1
+268,Media & Entertainment,fully_correct,1
+269,Geography,fully_correct,1
+270,Arts,extra_items,0.8571
+271,Politics & Government,fully_correct,1
+272,Politics & Government,fully_correct,1
+273,Finance & Economics,fully_correct,1
+274,Science,fully_correct,1
+275,Other,extra_items,0.8
+276,Politics & Government,fully_correct,1
+277,Finance & Economics,extra_items,0.8
+278,Other,fully_correct,1
+279,Science,fully_correct,1
+280,Geography,fully_correct,1
+281,Current Events,partly_correct,0.8889
+282,Politics & Government,fully_correct,1
+283,Finance & Economics,fully_correct,1
+284,Geography,fully_correct,1
+285,Education,fully_correct,1
+286,Education,fully_correct,1
+287,Sports,fully_correct,1
+288,Science,fully_correct,1
+289,Finance & Economics,fully_correct,1
+290,Health,fully_correct,1
+291,Media & Entertainment,fully_correct,1
+292,Geography,fully_correct,1
+293,Arts,fully_correct,1
+294,Finance & Economics,wrong,0
+295,Geography,fully_correct,1
+296,Finance & Economics,fully_correct,1
+297,Health,fully_correct,1
+298,Finance & Economics,fully_correct,1
+299,Media & Entertainment,fully_correct,1
+300,Health,fully_correct,1
+301,Science,extra_items,0.8
+302,Education,fully_correct,1
+303,Media & Entertainment,fully_correct,1
+304,Health,fully_correct,1
+305,Politics & Government,fully_correct,1
+306,Health,fully_correct,1
+307,Geography,fully_correct,1
+308,Health,fully_correct,1
+309,Finance & Economics,wrong,0
+310,Finance & Economics,fully_correct,1
+311,Geography,fully_correct,1
+312,Science,fully_correct,1
+313,Health,fully_correct,1
+314,Science,fully_correct,1
+315,Technology,wrong,0
+316,Health,fully_correct,1
+317,Finance & Economics,fully_correct,1
+318,Finance & Economics,fully_correct,1
+319,Finance & Economics,fully_correct,1
+320,Finance & Economics,fully_correct,1
+321,Geography,fully_correct,1
+322,Education,extra_items,0.8
+323,History,wrong,0
+324,Science,fully_correct,1
+325,Health,fully_correct,1
+326,Science,fully_correct,1
+327,Travel,partly_correct,0.8889
+328,Travel,fully_correct,1
+329,Health,fully_correct,1
+330,Finance & Economics,fully_correct,1
+331,Finance & Economics,fully_correct,1
+332,Health,extra_items,0.8
+333,Education,fully_correct,1
+334,Politics & Government,fully_correct,1
+335,Media & Entertainment,fully_correct,1
+336,Finance & Economics,fully_correct,1
+337,Politics & Government,fully_correct,1
+338,Politics & Government,partly_correct,0.75
+339,Politics & Government,fully_correct,1
+340,Finance & Economics,fully_correct,1
+341,Travel,fully_correct,1
+342,Finance & Economics,fully_correct,1
+343,Science,fully_correct,1
+344,History,extra_items,0.6667
+345,Education,fully_correct,1
+346,Finance & Economics,fully_correct,1
+347,Politics & Government,fully_correct,1
+348,Other,partly_correct,0.8333
+349,Health,fully_correct,1
+350,Health,fully_correct,1
+351,Arts,fully_correct,1
+352,Finance & Economics,fully_correct,1
+353,Health,fully_correct,1
+354,Geography,fully_correct,1
+355,Politics & Government,fully_correct,1
+356,Geography,fully_correct,1
+357,Finance & Economics,fully_correct,1
+358,Geography,fully_correct,1
+359,Science,partly_correct,0.6667
+360,Science,fully_correct,1
+361,Health,fully_correct,1
+362,Education,fully_correct,1
+363,Politics & Government,fully_correct,1
+364,Finance & Economics,fully_correct,1
+365,Technology,fully_correct,1
+366,Finance & Economics,fully_correct,1
+367,Finance & Economics,fully_correct,1
+368,Finance & Economics,fully_correct,1
+369,Finance & Economics,fully_correct,1
+370,Other,fully_correct,1
+371,Sports,fully_correct,1
+372,Finance & Economics,fully_correct,1
+373,Health,fully_correct,1
+374,Science,wrong,0
+375,Technology,fully_correct,1
+376,Geography,fully_correct,1
+377,Politics & Government,fully_correct,1
+378,Other,fully_correct,1
+379,Finance & Economics,fully_correct,1
+380,Other,fully_correct,1
+381,Politics & Government,fully_correct,1
+382,History,fully_correct,1
+383,Geography,fully_correct,1
+384,History,fully_correct,1
+385,Education,fully_correct,1
+386,Sports,fully_correct,1
+387,Other,fully_correct,1
+388,Health,partly_correct,0.75
+389,Politics & Government,fully_correct,1
+390,Finance & Economics,fully_correct,1
+391,History,fully_correct,1
+392,Politics & Government,fully_correct,1
+393,Education,fully_correct,1
+394,Science,extra_items,0.3333
+395,Education,fully_correct,1
+396,Finance & Economics,fully_correct,1
+397,History,fully_correct,1
+398,Education,fully_correct,1
+399,Other,fully_correct,1
+400,Finance & Economics,fully_correct,1
+401,Finance & Economics,partly_correct,0.6667
+402,Other,fully_correct,1
+403,Finance & Economics,fully_correct,1
+404,Science,extra_items,0.8
+405,History,fully_correct,1
+406,Politics & Government,fully_correct,1
+407,Health,fully_correct,1
+408,Geography,wrong,0
+409,Health,fully_correct,1
+410,Finance & Economics,fully_correct,1
+411,Politics & Government,fully_correct,1
+412,Politics & Government,fully_correct,1
+413,Science,fully_correct,1
+414,Finance & Economics,fully_correct,1
+415,Travel,fully_correct,1
+416,Education,fully_correct,1
+417,Politics & Government,fully_correct,1
+418,Finance & Economics,fully_correct,1
+419,Education,fully_correct,1
+420,Health,fully_correct,1
+421,Arts,partly_correct,0.2
+422,Media & Entertainment,fully_correct,1
+423,Health,fully_correct,1
+424,Science,fully_correct,1
+425,Geography,fully_correct,1
+426,Finance & Economics,fully_correct,1
+427,Technology,fully_correct,1
+428,History,fully_correct,1
+429,Education,fully_correct,1
+430,Geography,fully_correct,1
+431,Sports,fully_correct,1
+432,Finance & Economics,fully_correct,1
+433,Education,fully_correct,1
+434,History,fully_correct,1
+435,Sports,fully_correct,1
+436,Media & Entertainment,fully_correct,1
+437,Health,partly_correct,0.6667
+438,Geography,wrong,0
+439,Other,fully_correct,1
+440,Finance & Economics,fully_correct,1
+441,Science,fully_correct,1
+442,Politics & Government,fully_correct,1
+443,Science,fully_correct,1
+444,Education,partly_correct,0.4
+445,Education,fully_correct,1
+446,Travel,fully_correct,1
+447,Politics & Government,fully_correct,1
+448,Geography,fully_correct,1
+449,Other,fully_correct,1
+450,Geography,fully_correct,1
+451,Politics & Government,wrong,0
+452,Politics & Government,fully_correct,1
+453,Politics & Government,fully_correct,1
+454,Other,fully_correct,1
+455,Education,fully_correct,1
+456,Finance & Economics,fully_correct,1
+457,Geography,fully_correct,1
+458,Other,fully_correct,1
+459,Travel,partly_correct,0.4
+460,Health,fully_correct,1
+461,Education,fully_correct,1
+462,Finance & Economics,fully_correct,1
+463,Politics & Government,fully_correct,1
+464,Finance & Economics,extra_items,0.9167
+465,Education,fully_correct,1
+466,Science,fully_correct,1
+467,Travel,fully_correct,1
+468,Geography,fully_correct,1
+469,Geography,fully_correct,1
+470,Politics & Government,extra_items,0.8889
+471,Politics & Government,fully_correct,1
+472,Finance & Economics,fully_correct,1
+473,Politics & Government,fully_correct,1
+474,Media & Entertainment,fully_correct,1
+475,Politics & Government,fully_correct,1
+476,Politics & Government,fully_correct,1
+477,Education,fully_correct,1
+478,Politics & Government,partly_correct,0.8
+479,Politics & Government,fully_correct,1
+480,Geography,fully_correct,1
+481,Politics & Government,fully_correct,1
+482,Education,fully_correct,1
+483,History,extra_items,0.8
+484,Geography,fully_correct,1
+485,Other,fully_correct,1
+486,Health,fully_correct,1
+487,Politics & Government,fully_correct,1
+488,Politics & Government,fully_correct,1
+489,History,fully_correct,1
+490,Finance & Economics,fully_correct,1
+491,Health,wrong,0
+492,Other,fully_correct,1
+493,History,fully_correct,1
+494,Sports,extra_items,0.8571
+495,Politics & Government,fully_correct,1
+496,Finance & Economics,extra_items,0.8
+497,Education,partly_correct,0.9565
+498,Health,partly_correct,0.6667
+499,Politics & Government,fully_correct,1
+500,Health,fully_correct,1
+501,Other,fully_correct,1
+502,Finance & Economics,fully_correct,1
+503,Geography,fully_correct,1
+504,Arts,fully_correct,1
+505,Technology,fully_correct,1
+506,Health,wrong,0
+507,Health,fully_correct,1
+508,Finance & Economics,fully_correct,1
+509,History,fully_correct,1
+510,Finance & Economics,fully_correct,1
+511,Geography,fully_correct,1
+512,Media & Entertainment,fully_correct,1
+513,Politics & Government,fully_correct,1
+514,Finance & Economics,fully_correct,1
+515,Education,fully_correct,1
+516,Geography,fully_correct,1
+517,Science,fully_correct,1
+518,Other,fully_correct,1
+519,Health,fully_correct,1
+520,Arts,fully_correct,1
+521,Technology,fully_correct,1
+522,Geography,fully_correct,1
+523,Media & Entertainment,fully_correct,1
+524,Sports,fully_correct,1
+525,Science,fully_correct,1
+526,Health,fully_correct,1
+527,Finance & Economics,fully_correct,1
+528,Travel,fully_correct,1
+529,Education,fully_correct,1
+530,Finance & Economics,fully_correct,1
+531,Education,fully_correct,1
+532,Science,fully_correct,1
+533,Geography,fully_correct,1
+534,Education,fully_correct,1
+535,Politics & Government,fully_correct,1
+536,Finance & Economics,extra_items,0.9091
+537,Health,partly_correct,0.6667
+538,Science,fully_correct,1
+539,Finance & Economics,fully_correct,1
+540,Geography,fully_correct,1
+541,Politics & Government,fully_correct,1
+542,Education,fully_correct,1
+543,History,fully_correct,1
+544,Other,fully_correct,1
+545,Health,fully_correct,1
+546,Geography,fully_correct,1
+547,Science,fully_correct,1
+548,Education,fully_correct,1
+549,Sports,fully_correct,1
+550,Politics & Government,fully_correct,1
+551,Finance & Economics,fully_correct,1
+552,Finance & Economics,fully_correct,1
+553,Finance & Economics,fully_correct,1
+554,Politics & Government,fully_correct,1
+555,Education,fully_correct,1
+556,Education,extra_items,0.8571
+557,History,fully_correct,1
+558,Politics & Government,fully_correct,1
+559,Travel,fully_correct,1
+560,Other,fully_correct,1
+561,Other,fully_correct,1
+562,Politics & Government,fully_correct,1
+563,Arts,fully_correct,1
+564,Education,fully_correct,1
+565,Politics & Government,fully_correct,1
+566,Health,fully_correct,1
+567,Politics & Government,fully_correct,1
+568,Politics & Government,fully_correct,1
+569,Science,fully_correct,1
+570,Arts,fully_correct,1
+571,Geography,fully_correct,1
+572,Other,fully_correct,1
+573,Health,fully_correct,1
+574,Finance & Economics,fully_correct,1
+575,Politics & Government,fully_correct,1
+576,History,fully_correct,1
+577,Education,fully_correct,1
+578,Travel,fully_correct,1
+579,Finance & Economics,fully_correct,1
+580,Travel,fully_correct,1
+581,Travel,fully_correct,1
+582,History,fully_correct,1
+583,Other,partly_correct,0.5
+584,Sports,fully_correct,1
+585,Education,fully_correct,1
+586,History,fully_correct,1
+587,Politics & Government,fully_correct,1
+588,History,fully_correct,1
+589,Finance & Economics,fully_correct,1
+590,Geography,fully_correct,1
+591,Science,fully_correct,1
+592,Other,fully_correct,1
+593,Education,partly_correct,0.9333
+594,Finance & Economics,fully_correct,1
+595,Politics & Government,fully_correct,1
+596,Geography,fully_correct,1
+597,Politics & Government,fully_correct,1
+598,Other,fully_correct,1
+599,Education,fully_correct,1
+600,Sports,fully_correct,1
+601,Politics & Government,fully_correct,1
+602,Politics & Government,fully_correct,1
+603,Finance & Economics,fully_correct,1
+604,Other,fully_correct,1
+605,Media & Entertainment,fully_correct,1
+606,Science,fully_correct,1
+607,Education,fully_correct,1
+608,Finance & Economics,fully_correct,1
+609,Education,fully_correct,1
+610,Geography,fully_correct,1
+611,History,fully_correct,1
+612,Science,fully_correct,1
+613,Politics & Government,fully_correct,1
+614,Health,fully_correct,1
+615,Media & Entertainment,fully_correct,1
+616,Health,fully_correct,1
+617,Health,fully_correct,1
+618,Health,fully_correct,1
+619,Politics & Government,fully_correct,1
+620,Education,fully_correct,1
+621,Science,fully_correct,1
+622,Education,fully_correct,1
+623,Finance & Economics,extra_items,0.8
+624,Finance & Economics,fully_correct,1
+625,Education,fully_correct,1
+626,Travel,fully_correct,1
+627,Geography,fully_correct,1
+628,Science,fully_correct,1
+629,Science,fully_correct,1
+630,Education,fully_correct,1
+631,Geography,fully_correct,1
+632,Politics & Government,fully_correct,1
+633,Health,fully_correct,1
+634,Arts,fully_correct,1
+635,Politics & Government,fully_correct,1
+636,Politics & Government,fully_correct,1
+637,Other,fully_correct,1
+638,Other,fully_correct,1
+639,Finance & Economics,fully_correct,1
+640,Education,fully_correct,1
+641,Politics & Government,fully_correct,1
+642,Finance & Economics,fully_correct,1
+643,Politics & Government,fully_correct,1
+644,Science,extra_items,0.8889
+645,Finance & Economics,fully_correct,1
+646,Geography,fully_correct,1
+647,Science,fully_correct,1
+648,Finance & Economics,fully_correct,1
+649,Geography,fully_correct,1
+650,Education,fully_correct,1
+651,Politics & Government,fully_correct,1
+652,Travel,fully_correct,1
+653,Health,fully_correct,1
+654,Other,fully_correct,1
+655,History,fully_correct,1
+656,Geography,fully_correct,1
+657,Geography,fully_correct,1
+658,Education,fully_correct,1
+659,Other,partly_correct,0.6667
+660,Science,fully_correct,1
+661,Finance & Economics,fully_correct,1
+662,Media & Entertainment,fully_correct,1
+663,Technology,fully_correct,1
+664,Finance & Economics,fully_correct,1
+665,Education,fully_correct,1
+666,History,fully_correct,1
+667,Politics & Government,fully_correct,1
+668,Arts,fully_correct,1
+669,Health,fully_correct,1
+670,Technology,fully_correct,1
+671,Politics & Government,fully_correct,1
+672,Media & Entertainment,extra_items,0.5714
+673,Education,extra_items,0.9091
+674,History,fully_correct,1
+675,Technology,fully_correct,1
+676,Geography,fully_correct,1
+677,Geography,fully_correct,1
+678,Politics & Government,fully_correct,1
+679,Geography,fully_correct,1
+680,Education,fully_correct,1
+681,Finance & Economics,fully_correct,1
+682,Health,wrong,0
+683,Arts,fully_correct,1
+684,Technology,fully_correct,1
+685,Travel,fully_correct,1
+686,Finance & Economics,fully_correct,1
+687,Geography,fully_correct,1
+688,Technology,fully_correct,1
+689,Geography,fully_correct,1
+690,Politics & Government,fully_correct,1
+691,Science,fully_correct,1
+692,Science,fully_correct,1
+693,History,fully_correct,1
+694,Health,fully_correct,1
+695,Health,fully_correct,1
+696,Other,fully_correct,1
+697,Other,fully_correct,1
+698,Technology,fully_correct,1
+699,History,fully_correct,1
+700,Biology,fully_correct,1
+701,Arts,fully_correct,1
+702,Health,fully_correct,1
+703,Other,fully_correct,1
+704,Health,fully_correct,1
+705,Politics & Government,fully_correct,1
+706,Politics & Government,fully_correct,1
+707,Finance & Economics,wrong,0
+708,Media & Entertainment,fully_correct,1
+709,Arts,fully_correct,1
+710,Health,fully_correct,1
+711,Sports,fully_correct,1
+712,Other,fully_correct,1
+713,Education,fully_correct,1
+714,Geography,wrong,0
+715,Politics & Government,fully_correct,1
+716,Other,fully_correct,1
+717,Technology,fully_correct,1
+718,Travel,fully_correct,1
+719,Finance & Economics,fully_correct,1
+720,Finance & Economics,fully_correct,1
+721,Health,fully_correct,1
+722,Politics & Government,fully_correct,1
+723,Politics & Government,fully_correct,1
+724,Finance & Economics,fully_correct,1
+725,Education,fully_correct,1
+726,Geography,extra_items,0.9091
+727,Geography,fully_correct,1
+728,Politics & Government,fully_correct,1
+729,Politics & Government,fully_correct,1
+730,Geography,fully_correct,1
+731,Politics & Government,fully_correct,1
+732,Politics & Government,fully_correct,1
+733,Science,fully_correct,1
+734,Finance & Economics,fully_correct,1
+735,Travel,fully_correct,1
+736,Politics & Government,fully_correct,1
+737,Politics & Government,fully_correct,1
+738,Other,fully_correct,1
+739,Health,fully_correct,1
+740,Politics & Government,fully_correct,1
+741,Travel,fully_correct,1
+742,History,fully_correct,1
+743,Health,fully_correct,1
+744,Geography,fully_correct,1
+745,History,fully_correct,1
+746,Other,fully_correct,1
+747,Health,fully_correct,1
+748,Other,fully_correct,1
+749,Finance & Economics,fully_correct,1
+750,Other,fully_correct,1
+751,Politics & Government,fully_correct,1
+752,Finance & Economics,wrong,0
+753,Science,fully_correct,1
+754,Education,fully_correct,1
+755,Health,fully_correct,1
+756,Education,fully_correct,1
+757,Politics & Government,fully_correct,1
+758,Health,fully_correct,1
+759,Politics & Government,fully_correct,1
+760,Health,fully_correct,1
+761,Politics & Government,fully_correct,1
+762,Other,fully_correct,1
+763,Geography,fully_correct,1
+764,Travel,fully_correct,1
+765,Science,fully_correct,1
+766,Sports,fully_correct,1
+767,Media & Entertainment,fully_correct,1
+768,Education,fully_correct,1
+769,Travel,fully_correct,1
+770,Science,fully_correct,1
+771,Finance & Economics,fully_correct,1
+772,Other,fully_correct,1
+773,Finance & Economics,fully_correct,1
+774,Arts,fully_correct,1
+775,Education,fully_correct,1
+776,Finance & Economics,extra_items,0.8889
+777,Politics & Government,fully_correct,1
+778,Finance & Economics,fully_correct,1
+779,Sports,fully_correct,1
+780,Education,fully_correct,1
+781,Science,fully_correct,1
+782,Travel,fully_correct,1
+783,Science,fully_correct,1
+784,Finance & Economics,fully_correct,1
+785,Science,partly_correct,0.8571
+786,Politics & Government,fully_correct,1
+787,Geography,fully_correct,1
+788,Media & Entertainment,fully_correct,1
+789,Geography,fully_correct,1
+790,Geography,fully_correct,1
+791,Finance & Economics,fully_correct,1
+792,Politics & Government,fully_correct,1
+793,History,fully_correct,1
+794,Finance & Economics,fully_correct,1
+795,Finance & Economics,fully_correct,1
+796,Geography,fully_correct,1
+797,Other,fully_correct,1
+798,Politics & Government,fully_correct,1
+799,History,fully_correct,1
+800,History,fully_correct,1
+801,Finance & Economics,fully_correct,1
+802,Science,fully_correct,1
+803,Politics & Government,fully_correct,1
+804,Science,fully_correct,1
+805,History,fully_correct,1
+806,Education,fully_correct,1
+807,Other,fully_correct,1
+808,Media & Entertainment,fully_correct,1
+809,Geography,fully_correct,1
+810,Geography,fully_correct,1
+811,Politics & Government,fully_correct,1
+812,Finance & Economics,fully_correct,1
+813,Geography,fully_correct,1
+814,Politics & Government,fully_correct,1
+815,Politics & Government,fully_correct,1
+816,Other,extra_items,0.8
+817,Politics & Government,fully_correct,1
+818,Sports,fully_correct,1
+819,Travel,fully_correct,1
+820,Health,fully_correct,1
+821,Arts,fully_correct,1
+822,Other,fully_correct,1
+823,Politics & Government,fully_correct,1
+824,Health,fully_correct,1
+825,History,fully_correct,1
+826,Geography,wrong,0
+827,Health,fully_correct,1
+828,Education,fully_correct,1
+829,History,fully_correct,1
+830,History,fully_correct,1
+831,Politics & Government,fully_correct,1
+832,Politics & Government,fully_correct,1
+833,Travel,fully_correct,1
+834,Health,fully_correct,1
+835,Finance & Economics,fully_correct,1
+836,Science,fully_correct,1
+837,Other,fully_correct,1
+838,Health,fully_correct,1
+839,Education,fully_correct,1
+840,Geography,partly_correct,0.8571
+841,Health,fully_correct,1
+842,Politics & Government,fully_correct,1
+843,Science,fully_correct,1
+844,Geography,fully_correct,1
+845,History,extra_items,0.8
+846,Education,fully_correct,1
+847,Health,fully_correct,1
+848,Education,fully_correct,1
+849,Geography,fully_correct,1
+850,Arts,fully_correct,1
+851,Education,fully_correct,1
+852,Media & Entertainment,fully_correct,1
+853,Arts,fully_correct,1
+854,Finance & Economics,partly_correct,0.6667
+855,Travel,fully_correct,1
+856,Travel,fully_correct,1
+857,Science,fully_correct,1
+858,Travel,fully_correct,1
+859,History,extra_items,0.8333
+860,Politics & Government,partly_correct,0.8
+861,Arts,fully_correct,1
+862,Health,wrong,0
+863,Finance & Economics,fully_correct,1
+864,Geography,fully_correct,1
+865,Technology,fully_correct,1
+866,Travel,fully_correct,1
+867,Geography,fully_correct,1
+868,Other,fully_correct,1
+869,Politics & Government,fully_correct,1
+870,Politics & Government,fully_correct,1
+871,Geography,fully_correct,1
+872,Education,fully_correct,1
+873,Politics & Government,fully_correct,1
+874,Health,fully_correct,1
+875,History,fully_correct,1
+876,Geography,fully_correct,1
+877,Finance & Economics,wrong,0
+878,Finance & Economics,fully_correct,1
+879,Education,fully_correct,1
+880,Education,fully_correct,1
+881,Education,partly_correct,0.5
+882,Politics & Government,fully_correct,1
+883,Politics & Government,fully_correct,1
+884,Finance & Economics,fully_correct,1
+885,Finance & Economics,fully_correct,1
+886,Politics & Government,fully_correct,1
+887,Science,fully_correct,1
+888,Science,fully_correct,1
+889,Science,fully_correct,1
+890,Finance & Economics,fully_correct,1
+891,Education,fully_correct,1
+892,Health,fully_correct,1
+893,Science,wrong,0
+894,Media & Entertainment,fully_correct,1
+895,Politics & Government,fully_correct,1
+896,Politics & Government,extra_items,0.9333
+897,Finance & Economics,fully_correct,1
+898,Health,fully_correct,1
+899,Geography,fully_correct,1
+900,Science,fully_correct,1
